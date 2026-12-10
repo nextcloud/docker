@@ -1,9 +1,9 @@
 {
   "35": {
     "branch": "35",
-    "version": "35.0.3",
-    "url": "https://github.com/nextcloud-releases/server/releases/download/v35.0.3/nextcloud-35.0.3.tar.bz2",
-    "ascUrl": "https://github.com/nextcloud-releases/server/releases/download/v35.0.3/nextcloud-35.0.3.tar.bz2.asc",
+    "version": "35.0.4",
+    "url": "https://github.com/nextcloud-releases/server/releases/download/v35.0.4/nextcloud-35.0.4.tar.bz2",
+    "ascUrl": "https://github.com/nextcloud-releases/server/releases/download/v35.0.4/nextcloud-35.0.4.tar.bz2.asc",
     "variants": {
       "apache": {
         "variant": "apache",
@@ -20,16 +20,16 @@
       "fpm-alpine": {
         "variant": "fpm-alpine",
         "base": "alpine",
-        "baseVersion": "3.24",
+        "baseVersion": "3.25",
         "phpVersion": "8.5"
       }
     }
   },
   "34": {
     "branch": "34",
-    "version": "34.0.6",
-    "url": "https://github.com/nextcloud-releases/server/releases/download/v34.0.6/nextcloud-34.0.6.tar.bz2",
-    "ascUrl": "https://github.com/nextcloud-releases/server/releases/download/v34.0.6/nextcloud-34.0.6.tar.bz2.asc",
+    "version": "34.0.7",
+    "url": "https://github.com/nextcloud-releases/server/releases/download/v34.0.7/nextcloud-34.0.7.tar.bz2",
+    "ascUrl": "https://github.com/nextcloud-releases/server/releases/download/v34.0.7/nextcloud-34.0.7.tar.bz2.asc",
     "variants": {
       "apache": {
         "variant": "apache",
@@ -46,16 +46,16 @@
       "fpm-alpine": {
         "variant": "fpm-alpine",
         "base": "alpine",
-        "baseVersion": "3.24",
+        "baseVersion": "3.25",
         "phpVersion": "8.5"
       }
     }
   },
   "33": {
     "branch": "33",
-    "version": "33.0.11",
-    "url": "https://github.com/nextcloud-releases/server/releases/download/v33.0.11/nextcloud-33.0.11.tar.bz2",
-    "ascUrl": "https://github.com/nextcloud-releases/server/releases/download/v33.0.11/nextcloud-33.0.11.tar.bz2.asc",
+    "version": "33.0.12",
+    "url": "https://github.com/nextcloud-releases/server/releases/download/v33.0.12/nextcloud-33.0.12.tar.bz2",
+    "ascUrl": "https://github.com/nextcloud-releases/server/releases/download/v33.0.12/nextcloud-33.0.12.tar.bz2.asc",
     "variants": {
       "apache": {
         "variant": "apache",
@@ -72,7 +72,7 @@
       "fpm-alpine": {
         "variant": "fpm-alpine",
         "base": "alpine",
-        "baseVersion": "3.24",
+        "baseVersion": "3.25",
         "phpVersion": "8.4"
       }
     }
@@ -98,7 +98,7 @@
       "fpm-alpine": {
         "variant": "fpm-alpine",
         "base": "alpine",
-        "baseVersion": "3.24",
+        "baseVersion": "3.25",
         "phpVersion": "8.3"
       }
     }
