@@ -1,5 +1,5 @@
 # DO NOT EDIT: created by update.sh from Dockerfile-alpine.template
-FROM php:8.4-fpm-alpine3.24
+FROM php:8.4-fpm-alpine3.25
 
 # entrypoint.sh and cron.sh dependencies
 RUN set -ex; \

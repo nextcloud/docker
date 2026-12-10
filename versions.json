@@ -20,7 +20,7 @@
       "fpm-alpine": {
         "variant": "fpm-alpine",
         "base": "alpine",
-        "baseVersion": "3.24",
+        "baseVersion": "3.25",
         "phpVersion": "8.5"
       }
     }
@@ -46,7 +46,7 @@
       "fpm-alpine": {
         "variant": "fpm-alpine",
         "base": "alpine",
-        "baseVersion": "3.24",
+        "baseVersion": "3.25",
         "phpVersion": "8.5"
       }
     }
@@ -72,7 +72,7 @@
       "fpm-alpine": {
         "variant": "fpm-alpine",
         "base": "alpine",
-        "baseVersion": "3.24",
+        "baseVersion": "3.25",
         "phpVersion": "8.4"
       }
     }
@@ -98,7 +98,7 @@
       "fpm-alpine": {
         "variant": "fpm-alpine",
         "base": "alpine",
-        "baseVersion": "3.24",
+        "baseVersion": "3.25",
         "phpVersion": "8.3"
       }
     }

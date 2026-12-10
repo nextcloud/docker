@@ -2,7 +2,7 @@
 set -eo pipefail
 
 declare -A alpine_version=(
-	[default]='3.24'
+	[default]='3.25'
 )
 
 declare -A debian_version=(
