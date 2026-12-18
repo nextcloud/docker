@@ -122,6 +122,7 @@ RUN { \
         echo 'memory_limit=${PHP_MEMORY_LIMIT}'; \
         echo 'upload_max_filesize=${PHP_UPLOAD_LIMIT}'; \
         echo 'post_max_size=${PHP_UPLOAD_LIMIT}'; \
+        echo 'expose_php=Off'; \
     } > "${PHP_INI_DIR}/conf.d/nextcloud.ini"; \
     \
     mkdir /var/www/data; \
@@ -150,6 +151,12 @@ RUN { \
      echo 'LimitRequestBody ${APACHE_BODY_LIMIT}'; \
     } > /etc/apache2/conf-available/apache-limits.conf; \
     a2enconf apache-limits
+
+RUN { \
+     echo 'ServerTokens Prod'; \
+     echo 'ServerSignature Off'; \
+    } > /etc/apache2/conf-available/zz-server-security.conf; \
+    a2enconf zz-server-security
 
 ENV NEXTCLOUD_VERSION 35.0.4
 
