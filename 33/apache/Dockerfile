@@ -71,7 +71,7 @@ RUN set -ex; \
     pecl install --configureoptions 'enable-memcached-igbinary="yes"' \
         memcached-3.4.0; \
     pecl install --configureoptions 'enable-redis-igbinary="yes" enable-redis-zstd="yes" enable-redis-lz4="yes"' \
-        redis-6.3.0; \
+        redis-6.4.0; \
     \
     docker-php-ext-enable \
         apcu \
