@@ -13,7 +13,7 @@ The Dockerfiles use the default images as base image and build on top of it.
 
 Example | Description
 ------- | -------
-[cron](https://github.com/nextcloud/docker/tree/master/.examples/dockerfiles/cron) | uses supervisor to run the cron job inside the container (so no extra container is needed). This image runs `supervisord` to start nextcloud and cron as two seperate processes inside the container.
+[cron](https://github.com/nextcloud/docker/tree/master/.examples/dockerfiles/cron) | uses supervisor to run the cron job inside the container (so no extra container is needed). This image runs `supervisord` to start nextcloud and cron as two separate processes inside the container.
 [imap](https://github.com/nextcloud/docker/tree/master/.examples/dockerfiles/imap) | adds dependencies required to authenticate users via imap
 [smb](https://github.com/nextcloud/docker/tree/master/.examples/dockerfiles/smb) | adds dependencies required to use smb shares
 [full](https://github.com/nextcloud/docker/tree/master/.examples/dockerfiles/full) | adds dependencies for ALL optional packages and cron functionality via supervisor (as in the `cron` example Dockerfile).
@@ -58,7 +58,7 @@ The required steps for each optional/recommended package that is not already in 
 #### CRON via supervisor
 `apt install supervisor`
 `mkdir /var/log/supervisord /var/run/supervisord`
-The following Dockerfile commands are also necessary for a sucessfull cron installation:
+The following Dockerfile commands are also necessary for a successful cron installation:
 `COPY supervisord.conf /etc/supervisor/supervisord.conf`
 `CMD ["/usr/bin/supervisord"]`
 
@@ -72,7 +72,7 @@ The docker compose examples make heavily use of derived Dockerfiles to add confi
 
 
 ### insecure
-This example should only be used for testing on the local network because it uses a unencrypted http connection.
+This example should only be used for testing on the local network because it uses an unencrypted http connection.
 When you want to have your server reachable from the internet adding HTTPS-encryption is mandatory!
 For this use one of the [with-nginx-proxy](#with-nginx-proxy) examples.
 
